@@ -1,0 +1,23 @@
+{
+  "name": "assert-chai",
+  "version": "1.0.0",
+  "description": "Chai-compatible wrappers around node:assert/strict",
+  "type": "module",
+  "main": "index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "dependencies": {},
+  "author": {
+    "name": "JAzzNoTE",
+    "url": "https://github.com/JAzzNoTE-corp2/assert-chai"
+  },
+  "license": "",
+  "homepage": "",
+  "repository": {},
+  "keywords": [],
+  "scripts": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
